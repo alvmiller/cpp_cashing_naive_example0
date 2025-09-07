@@ -1,0 +1,2 @@
+# cpp_cashing_naive_example0
+cpp_cashing_naive_example0
